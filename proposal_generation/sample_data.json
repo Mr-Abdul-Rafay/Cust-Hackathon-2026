@@ -1,0 +1,1192 @@
+{
+    "questions": [
+        {
+            "question_id": "REQ-01",
+            "question_text": "Describe your experience in architecting and deploying highly scalable cloud applications that support at least 10,000 concurrent users with sub-second response times. How do you handle load balancing and database scaling?",
+            "section": "Technical Architecture & Performance",
+            "relevant_capabilities": [
+                {
+                    "title": "Enterprise Cloud Migration for Vanguard Defense Systems",
+                    "description": "Led the architecture and migration of legacy on-premises databases and services to a multi-region cloud structure. Designed for active-active auto-scaling, supporting over 20,000 concurrent sessions. Achieved sub-second response times and high availability.",
+                    "similarity_score": 0.92,
+                    "contract_value": "$2,403,000",
+                    "certifications": [
+                        "Google Cloud Professional Cloud Architect"
+                    ],
+                    "client": "Vanguard Defense Systems",
+                    "year": 2021
+                },
+                {
+                    "title": "Enterprise Cloud Migration for Pinnacle Capital",
+                    "description": "Led the architecture and migration of legacy on-premises databases and services to a multi-region cloud structure. Designed for active-active auto-scaling, supporting over 20,000 concurrent sessions. Achieved sub-second response times and high availability.",
+                    "similarity_score": 0.89,
+                    "contract_value": "$505,000",
+                    "certifications": [
+                        "AWS Certified Solutions Architect",
+                        "HIPAA Compliance Certified"
+                    ],
+                    "client": "Pinnacle Capital",
+                    "year": 2025
+                },
+                {
+                    "title": "Enterprise Cloud Migration for Metro Transit Authority",
+                    "description": "Led the architecture and migration of legacy on-premises databases and services to a multi-region cloud structure. Designed for active-active auto-scaling, supporting over 20,000 concurrent sessions. Achieved sub-second response times and high availability.",
+                    "similarity_score": 0.86,
+                    "contract_value": "$4,712,000",
+                    "certifications": [
+                        "CEH",
+                        "PCI-DSS",
+                        "ITIL v4"
+                    ],
+                    "client": "Metro Transit Authority",
+                    "year": 2021
+                },
+                {
+                    "title": "Enterprise Cloud Migration for Vanguard Defense Systems",
+                    "description": "Led the architecture and migration of legacy on-premises databases and services to a multi-region cloud structure. Designed for active-active auto-scaling, supporting over 20,000 concurrent sessions. Achieved sub-second response times and high availability.",
+                    "similarity_score": 0.83,
+                    "contract_value": "$670,000",
+                    "certifications": [
+                        "HIPAA Compliance Certified",
+                        "PMP"
+                    ],
+                    "client": "Vanguard Defense Systems",
+                    "year": 2023
+                }
+            ]
+        },
+        {
+            "question_id": "REQ-02",
+            "question_text": "Explain your organization's approach to cybersecurity, specifically how you ensure data encryption at rest and in transit, protection against OWASP Top 10 vulnerabilities, and compliance with SOC 2 Type II or ISO 27001 standards.",
+            "section": "Security & Compliance",
+            "relevant_capabilities": [
+                {
+                    "title": "Cybersecurity Modernization & SOC 2 Compliance",
+                    "description": "Implemented comprehensive cybersecurity posture improvements, including end-to-end data encryption at rest (AES-256) and in transit (TLS 1.3), automated vulnerability scanning, and robust IAM policies. Successfully guided client through SOC 2 Type II audit.",
+                    "similarity_score": 0.94,
+                    "contract_value": "$3,606,000",
+                    "certifications": [
+                        "CISSP"
+                    ],
+                    "client": "Core Telecom",
+                    "year": 2020
+                },
+                {
+                    "title": "Cybersecurity Modernization & SOC 2 Compliance",
+                    "description": "Implemented comprehensive cybersecurity posture improvements, including end-to-end data encryption at rest (AES-256) and in transit (TLS 1.3), automated vulnerability scanning, and robust IAM policies. Successfully guided client through SOC 2 Type II audit.",
+                    "similarity_score": 0.91,
+                    "contract_value": "$3,112,000",
+                    "certifications": [
+                        "CISSP"
+                    ],
+                    "client": "State Department of Education",
+                    "year": 2024
+                },
+                {
+                    "title": "Cybersecurity Modernization & SOC 2 Compliance",
+                    "description": "Implemented comprehensive cybersecurity posture improvements, including end-to-end data encryption at rest (AES-256) and in transit (TLS 1.3), automated vulnerability scanning, and robust IAM policies. Successfully guided client through SOC 2 Type II audit.",
+                    "similarity_score": 0.88,
+                    "contract_value": "$412,000",
+                    "certifications": [
+                        "PMP",
+                        "SOC 2 Type II"
+                    ],
+                    "client": "Zenith Cybernetics",
+                    "year": 2022
+                },
+                {
+                    "title": "Cybersecurity Modernization & SOC 2 Compliance",
+                    "description": "Implemented comprehensive cybersecurity posture improvements, including end-to-end data encryption at rest (AES-256) and in transit (TLS 1.3), automated vulnerability scanning, and robust IAM policies. Successfully guided client through SOC 2 Type II audit.",
+                    "similarity_score": 0.85,
+                    "contract_value": "$1,088,000",
+                    "certifications": [
+                        "PMP",
+                        "ITIL v4",
+                        "CEH"
+                    ],
+                    "client": "Global Logistics Inc",
+                    "year": 2025
+                }
+            ]
+        },
+        {
+            "question_id": "REQ-03",
+            "question_text": "Detail your software development lifecycle. What agile methodologies do you use, how do you handle sprints, and what certifications (e.g. Scrum Master, SAFe) do your key personnel hold?",
+            "section": "Development Methodology & Personnel",
+            "relevant_capabilities": [
+                {
+                    "title": "Agile Software Development and Support Platform",
+                    "description": "Delivered core product development using Scrum-based agile development methodology with bi-weekly sprints, CI/CD automated pipeline, and TDD practices. Managed cross-functional teams with SAFe Agilist and Scrum Master certifications.",
+                    "similarity_score": 0.9,
+                    "contract_value": "$4,747,000",
+                    "certifications": [
+                        "PCI-DSS",
+                        "AWS Certified Solutions Architect",
+                        "SAFe Agilist"
+                    ],
+                    "client": "Nova Retail Group",
+                    "year": 2021
+                },
+                {
+                    "title": "Agile Software Development and Support Platform",
+                    "description": "Delivered core product development using Scrum-based agile development methodology with bi-weekly sprints, CI/CD automated pipeline, and TDD practices. Managed cross-functional teams with SAFe Agilist and Scrum Master certifications.",
+                    "similarity_score": 0.87,
+                    "contract_value": "$803,000",
+                    "certifications": [
+                        "ITIL v4"
+                    ],
+                    "client": "Department of Transportation",
+                    "year": 2021
+                },
+                {
+                    "title": "Agile Software Development and Support Platform",
+                    "description": "Delivered core product development using Scrum-based agile development methodology with bi-weekly sprints, CI/CD automated pipeline, and TDD practices. Managed cross-functional teams with SAFe Agilist and Scrum Master certifications.",
+                    "similarity_score": 0.84,
+                    "contract_value": "$4,239,000",
+                    "certifications": [
+                        "HIPAA Compliance Certified",
+                        "CISSP",
+                        "Google Cloud Professional Cloud Architect"
+                    ],
+                    "client": "Nova Retail Group",
+                    "year": 2023
+                },
+                {
+                    "title": "Agile Software Development and Support Platform",
+                    "description": "Delivered core product development using Scrum-based agile development methodology with bi-weekly sprints, CI/CD automated pipeline, and TDD practices. Managed cross-functional teams with SAFe Agilist and Scrum Master certifications.",
+                    "similarity_score": 0.81,
+                    "contract_value": "$3,711,000",
+                    "certifications": [
+                        "ISO 27001",
+                        "TOGAF"
+                    ],
+                    "client": "SecureCare Hospitals",
+                    "year": 2021
+                }
+            ]
+        },
+        {
+            "question_id": "REQ-04",
+            "question_text": "Outline your experience in developing analytics platforms or reporting dashboards. How do you integrate with heterogeneous data sources, and how do you ensure visual accessibility (WCAG 2.1 AA)?",
+            "section": "Data Analytics & User Experience",
+            "relevant_capabilities": [
+                {
+                    "title": "Homogeneous Data Analytics & WCAG Accessibility Portal",
+                    "description": "Created a unified analytics dashboard integrating data from 8 heterogeneous databases. Provided real-time visualization of key performance indicators with full accessibility compliance matching WCAG 2.1 Level AA standards.",
+                    "similarity_score": 0.93,
+                    "contract_value": "$1,457,000",
+                    "certifications": [
+                        "CEH",
+                        "Google Cloud Professional Cloud Architect"
+                    ],
+                    "client": "Summit Energy Partners",
+                    "year": 2025
+                },
+                {
+                    "title": "Homogeneous Data Analytics & WCAG Accessibility Portal",
+                    "description": "Created a unified analytics dashboard integrating data from 8 heterogeneous databases. Provided real-time visualization of key performance indicators with full accessibility compliance matching WCAG 2.1 Level AA standards.",
+                    "similarity_score": 0.9,
+                    "contract_value": "$1,482,000",
+                    "certifications": [
+                        "Certified ScrumMaster (CSM)",
+                        "CEH"
+                    ],
+                    "client": "Global Logistics Inc",
+                    "year": 2022
+                },
+                {
+                    "title": "Homogeneous Data Analytics & WCAG Accessibility Portal",
+                    "description": "Created a unified analytics dashboard integrating data from 8 heterogeneous databases. Provided real-time visualization of key performance indicators with full accessibility compliance matching WCAG 2.1 Level AA standards.",
+                    "similarity_score": 0.87,
+                    "contract_value": "$3,659,000",
+                    "certifications": [
+                        "TOGAF",
+                        "AWS Certified Solutions Architect"
+                    ],
+                    "client": "Apex Financial Corp",
+                    "year": 2024
+                },
+                {
+                    "title": "Homogeneous Data Analytics & WCAG Accessibility Portal",
+                    "description": "Created a unified analytics dashboard integrating data from 8 heterogeneous databases. Provided real-time visualization of key performance indicators with full accessibility compliance matching WCAG 2.1 Level AA standards.",
+                    "similarity_score": 0.84,
+                    "contract_value": "$4,308,000",
+                    "certifications": [
+                        "CISM",
+                        "PCI-DSS",
+                        "CEH"
+                    ],
+                    "client": "Horizon Aerospace",
+                    "year": 2020
+                }
+            ]
+        },
+        {
+            "question_id": "REQ-05",
+            "question_text": "Explain your disaster recovery plan for hosted systems. What are your target Recovery Point Objectives (RPO) and Recovery Time Objectives (RTO), and how do you conduct backup verification?",
+            "section": "Disaster Recovery & Business Continuity",
+            "relevant_capabilities": [
+                {
+                    "title": "Disaster Recovery and Resilient Backup System",
+                    "description": "Designed and deployed a geo-redundant disaster recovery framework. Implemented real-time database replication, yielding a Recovery Point Objective (RPO) of under 5 minutes and a Recovery Time Objective (RTO) of under 1 hour.",
+                    "similarity_score": 0.91,
+                    "contract_value": "$987,000",
+                    "certifications": [
+                        "AWS Certified Solutions Architect",
+                        "Microsoft Certified: Azure Solutions Architect"
+                    ],
+                    "client": "Apex Financial Corp",
+                    "year": 2020
+                },
+                {
+                    "title": "Disaster Recovery and Resilient Backup System",
+                    "description": "Designed and deployed a geo-redundant disaster recovery framework. Implemented real-time database replication, yielding a Recovery Point Objective (RPO) of under 5 minutes and a Recovery Time Objective (RTO) of under 1 hour.",
+                    "similarity_score": 0.88,
+                    "contract_value": "$4,525,000",
+                    "certifications": [
+                        "Microsoft Certified: Azure Solutions Architect"
+                    ],
+                    "client": "Global Logistics Inc",
+                    "year": 2025
+                },
+                {
+                    "title": "Disaster Recovery and Resilient Backup System",
+                    "description": "Designed and deployed a geo-redundant disaster recovery framework. Implemented real-time database replication, yielding a Recovery Point Objective (RPO) of under 5 minutes and a Recovery Time Objective (RTO) of under 1 hour.",
+                    "similarity_score": 0.85,
+                    "contract_value": "$894,000",
+                    "certifications": [
+                        "Google Cloud Professional Cloud Architect"
+                    ],
+                    "client": "Apex Financial Corp",
+                    "year": 2020
+                },
+                {
+                    "title": "Disaster Recovery and Resilient Backup System",
+                    "description": "Designed and deployed a geo-redundant disaster recovery framework. Implemented real-time database replication, yielding a Recovery Point Objective (RPO) of under 5 minutes and a Recovery Time Objective (RTO) of under 1 hour.",
+                    "similarity_score": 0.82,
+                    "contract_value": "$3,213,000",
+                    "certifications": [
+                        "ISO 27001",
+                        "CISM",
+                        "Microsoft Certified: Azure Solutions Architect"
+                    ],
+                    "client": "Nexus Tech Solutions",
+                    "year": 2021
+                }
+            ]
+        }
+    ],
+    "capability_library": [
+        {
+            "title": "Enterprise Cloud Migration for Vanguard Defense Systems",
+            "client": "Vanguard Defense Systems",
+            "industry": "Healthcare",
+            "contract_value": "$2,403,000",
+            "year": 2021,
+            "certifications": [
+                "Google Cloud Professional Cloud Architect"
+            ],
+            "description": "Led the architecture and migration of legacy on-premises databases and services to a multi-region cloud structure. Designed for active-active auto-scaling, supporting over 20,000 concurrent sessions. Achieved sub-second response times and high availability.",
+            "tech_stack": [
+                "React",
+                "Node.js",
+                "PostgreSQL",
+                "AWS"
+            ]
+        },
+        {
+            "title": "Cybersecurity Modernization & SOC 2 Compliance",
+            "client": "Core Telecom",
+            "industry": "Healthcare",
+            "contract_value": "$3,606,000",
+            "year": 2020,
+            "certifications": [
+                "CISSP"
+            ],
+            "description": "Implemented comprehensive cybersecurity posture improvements, including end-to-end data encryption at rest (AES-256) and in transit (TLS 1.3), automated vulnerability scanning, and robust IAM policies. Successfully guided client through SOC 2 Type II audit.",
+            "tech_stack": [
+                "Angular",
+                "Spring Boot",
+                "Oracle",
+                "Azure"
+            ]
+        },
+        {
+            "title": "Agile Software Development and Support Platform",
+            "client": "Nova Retail Group",
+            "industry": "Retail",
+            "contract_value": "$4,747,000",
+            "year": 2021,
+            "certifications": [
+                "PCI-DSS",
+                "AWS Certified Solutions Architect",
+                "SAFe Agilist"
+            ],
+            "description": "Delivered core product development using Scrum-based agile development methodology with bi-weekly sprints, CI/CD automated pipeline, and TDD practices. Managed cross-functional teams with SAFe Agilist and Scrum Master certifications.",
+            "tech_stack": [
+                "React",
+                "Node.js",
+                "PostgreSQL",
+                "AWS"
+            ]
+        },
+        {
+            "title": "Homogeneous Data Analytics & WCAG Accessibility Portal",
+            "client": "Summit Energy Partners",
+            "industry": "Logistics",
+            "contract_value": "$1,457,000",
+            "year": 2025,
+            "certifications": [
+                "CEH",
+                "Google Cloud Professional Cloud Architect"
+            ],
+            "description": "Created a unified analytics dashboard integrating data from 8 heterogeneous databases. Provided real-time visualization of key performance indicators with full accessibility compliance matching WCAG 2.1 Level AA standards.",
+            "tech_stack": [
+                "React",
+                "Node.js",
+                "PostgreSQL",
+                "AWS"
+            ]
+        },
+        {
+            "title": "Disaster Recovery and Resilient Backup System",
+            "client": "Apex Financial Corp",
+            "industry": "Retail",
+            "contract_value": "$987,000",
+            "year": 2020,
+            "certifications": [
+                "AWS Certified Solutions Architect",
+                "Microsoft Certified: Azure Solutions Architect"
+            ],
+            "description": "Designed and deployed a geo-redundant disaster recovery framework. Implemented real-time database replication, yielding a Recovery Point Objective (RPO) of under 5 minutes and a Recovery Time Objective (RTO) of under 1 hour.",
+            "tech_stack": [
+                "React Native",
+                "Firebase",
+                "Node.js",
+                "MongoDB"
+            ]
+        },
+        {
+            "title": "Enterprise Cloud Migration for Pinnacle Capital",
+            "client": "Pinnacle Capital",
+            "industry": "Energy",
+            "contract_value": "$505,000",
+            "year": 2025,
+            "certifications": [
+                "AWS Certified Solutions Architect",
+                "HIPAA Compliance Certified"
+            ],
+            "description": "Led the architecture and migration of legacy on-premises databases and services to a multi-region cloud structure. Designed for active-active auto-scaling, supporting over 20,000 concurrent sessions. Achieved sub-second response times and high availability.",
+            "tech_stack": [
+                "ASP.NET Core",
+                "SQL Server",
+                "IIS",
+                "Azure"
+            ]
+        },
+        {
+            "title": "Cybersecurity Modernization & SOC 2 Compliance",
+            "client": "State Department of Education",
+            "industry": "Healthcare",
+            "contract_value": "$3,112,000",
+            "year": 2024,
+            "certifications": [
+                "CISSP"
+            ],
+            "description": "Implemented comprehensive cybersecurity posture improvements, including end-to-end data encryption at rest (AES-256) and in transit (TLS 1.3), automated vulnerability scanning, and robust IAM policies. Successfully guided client through SOC 2 Type II audit.",
+            "tech_stack": [
+                "ASP.NET Core",
+                "SQL Server",
+                "IIS",
+                "Azure"
+            ]
+        },
+        {
+            "title": "Agile Software Development and Support Platform",
+            "client": "Department of Transportation",
+            "industry": "Retail",
+            "contract_value": "$803,000",
+            "year": 2021,
+            "certifications": [
+                "ITIL v4"
+            ],
+            "description": "Delivered core product development using Scrum-based agile development methodology with bi-weekly sprints, CI/CD automated pipeline, and TDD practices. Managed cross-functional teams with SAFe Agilist and Scrum Master certifications.",
+            "tech_stack": [
+                "ASP.NET Core",
+                "SQL Server",
+                "IIS",
+                "Azure"
+            ]
+        },
+        {
+            "title": "Homogeneous Data Analytics & WCAG Accessibility Portal",
+            "client": "Global Logistics Inc",
+            "industry": "Defense",
+            "contract_value": "$1,482,000",
+            "year": 2022,
+            "certifications": [
+                "Certified ScrumMaster (CSM)",
+                "CEH"
+            ],
+            "description": "Created a unified analytics dashboard integrating data from 8 heterogeneous databases. Provided real-time visualization of key performance indicators with full accessibility compliance matching WCAG 2.1 Level AA standards.",
+            "tech_stack": [
+                "React Native",
+                "Firebase",
+                "Node.js",
+                "MongoDB"
+            ]
+        },
+        {
+            "title": "Disaster Recovery and Resilient Backup System",
+            "client": "Global Logistics Inc",
+            "industry": "Healthcare",
+            "contract_value": "$4,525,000",
+            "year": 2025,
+            "certifications": [
+                "Microsoft Certified: Azure Solutions Architect"
+            ],
+            "description": "Designed and deployed a geo-redundant disaster recovery framework. Implemented real-time database replication, yielding a Recovery Point Objective (RPO) of under 5 minutes and a Recovery Time Objective (RTO) of under 1 hour.",
+            "tech_stack": [
+                "Vue.js",
+                "Python",
+                "FastAPI",
+                "MongoDB",
+                "GCP"
+            ]
+        },
+        {
+            "title": "Enterprise Cloud Migration for Metro Transit Authority",
+            "client": "Metro Transit Authority",
+            "industry": "Education",
+            "contract_value": "$4,712,000",
+            "year": 2021,
+            "certifications": [
+                "CEH",
+                "PCI-DSS",
+                "ITIL v4"
+            ],
+            "description": "Led the architecture and migration of legacy on-premises databases and services to a multi-region cloud structure. Designed for active-active auto-scaling, supporting over 20,000 concurrent sessions. Achieved sub-second response times and high availability.",
+            "tech_stack": [
+                "ASP.NET Core",
+                "SQL Server",
+                "IIS",
+                "Azure"
+            ]
+        },
+        {
+            "title": "Cybersecurity Modernization & SOC 2 Compliance",
+            "client": "Zenith Cybernetics",
+            "industry": "Government",
+            "contract_value": "$412,000",
+            "year": 2022,
+            "certifications": [
+                "PMP",
+                "SOC 2 Type II"
+            ],
+            "description": "Implemented comprehensive cybersecurity posture improvements, including end-to-end data encryption at rest (AES-256) and in transit (TLS 1.3), automated vulnerability scanning, and robust IAM policies. Successfully guided client through SOC 2 Type II audit.",
+            "tech_stack": [
+                "Django",
+                "PostgreSQL",
+                "Docker",
+                "Kubernetes"
+            ]
+        },
+        {
+            "title": "Agile Software Development and Support Platform",
+            "client": "Nova Retail Group",
+            "industry": "Energy",
+            "contract_value": "$4,239,000",
+            "year": 2023,
+            "certifications": [
+                "HIPAA Compliance Certified",
+                "CISSP",
+                "Google Cloud Professional Cloud Architect"
+            ],
+            "description": "Delivered core product development using Scrum-based agile development methodology with bi-weekly sprints, CI/CD automated pipeline, and TDD practices. Managed cross-functional teams with SAFe Agilist and Scrum Master certifications.",
+            "tech_stack": [
+                "Django",
+                "PostgreSQL",
+                "Docker",
+                "Kubernetes"
+            ]
+        },
+        {
+            "title": "Homogeneous Data Analytics & WCAG Accessibility Portal",
+            "client": "Apex Financial Corp",
+            "industry": "Retail",
+            "contract_value": "$3,659,000",
+            "year": 2024,
+            "certifications": [
+                "TOGAF",
+                "AWS Certified Solutions Architect"
+            ],
+            "description": "Created a unified analytics dashboard integrating data from 8 heterogeneous databases. Provided real-time visualization of key performance indicators with full accessibility compliance matching WCAG 2.1 Level AA standards.",
+            "tech_stack": [
+                "ASP.NET Core",
+                "SQL Server",
+                "IIS",
+                "Azure"
+            ]
+        },
+        {
+            "title": "Disaster Recovery and Resilient Backup System",
+            "client": "Apex Financial Corp",
+            "industry": "Telecom",
+            "contract_value": "$894,000",
+            "year": 2020,
+            "certifications": [
+                "Google Cloud Professional Cloud Architect"
+            ],
+            "description": "Designed and deployed a geo-redundant disaster recovery framework. Implemented real-time database replication, yielding a Recovery Point Objective (RPO) of under 5 minutes and a Recovery Time Objective (RTO) of under 1 hour.",
+            "tech_stack": [
+                "Python",
+                "PyTorch",
+                "Spark",
+                "AWS S3",
+                "Snowflake"
+            ]
+        },
+        {
+            "title": "Enterprise Cloud Migration for Vanguard Defense Systems",
+            "client": "Vanguard Defense Systems",
+            "industry": "Finance",
+            "contract_value": "$670,000",
+            "year": 2023,
+            "certifications": [
+                "HIPAA Compliance Certified",
+                "PMP"
+            ],
+            "description": "Led the architecture and migration of legacy on-premises databases and services to a multi-region cloud structure. Designed for active-active auto-scaling, supporting over 20,000 concurrent sessions. Achieved sub-second response times and high availability.",
+            "tech_stack": [
+                "Go",
+                "Rust",
+                "gRPC",
+                "PostgreSQL",
+                "AWS"
+            ]
+        },
+        {
+            "title": "Cybersecurity Modernization & SOC 2 Compliance",
+            "client": "Global Logistics Inc",
+            "industry": "Telecom",
+            "contract_value": "$1,088,000",
+            "year": 2025,
+            "certifications": [
+                "PMP",
+                "ITIL v4",
+                "CEH"
+            ],
+            "description": "Implemented comprehensive cybersecurity posture improvements, including end-to-end data encryption at rest (AES-256) and in transit (TLS 1.3), automated vulnerability scanning, and robust IAM policies. Successfully guided client through SOC 2 Type II audit.",
+            "tech_stack": [
+                "React",
+                "Node.js",
+                "PostgreSQL",
+                "AWS"
+            ]
+        },
+        {
+            "title": "Agile Software Development and Support Platform",
+            "client": "SecureCare Hospitals",
+            "industry": "Healthcare",
+            "contract_value": "$3,711,000",
+            "year": 2021,
+            "certifications": [
+                "ISO 27001",
+                "TOGAF"
+            ],
+            "description": "Delivered core product development using Scrum-based agile development methodology with bi-weekly sprints, CI/CD automated pipeline, and TDD practices. Managed cross-functional teams with SAFe Agilist and Scrum Master certifications.",
+            "tech_stack": [
+                "ASP.NET Core",
+                "SQL Server",
+                "IIS",
+                "Azure"
+            ]
+        },
+        {
+            "title": "Homogeneous Data Analytics & WCAG Accessibility Portal",
+            "client": "Horizon Aerospace",
+            "industry": "Logistics",
+            "contract_value": "$4,308,000",
+            "year": 2020,
+            "certifications": [
+                "CISM",
+                "PCI-DSS",
+                "CEH"
+            ],
+            "description": "Created a unified analytics dashboard integrating data from 8 heterogeneous databases. Provided real-time visualization of key performance indicators with full accessibility compliance matching WCAG 2.1 Level AA standards.",
+            "tech_stack": [
+                "Vue.js",
+                "Python",
+                "FastAPI",
+                "MongoDB",
+                "GCP"
+            ]
+        },
+        {
+            "title": "Disaster Recovery and Resilient Backup System",
+            "client": "Nexus Tech Solutions",
+            "industry": "Retail",
+            "contract_value": "$3,213,000",
+            "year": 2021,
+            "certifications": [
+                "ISO 27001",
+                "CISM",
+                "Microsoft Certified: Azure Solutions Architect"
+            ],
+            "description": "Designed and deployed a geo-redundant disaster recovery framework. Implemented real-time database replication, yielding a Recovery Point Objective (RPO) of under 5 minutes and a Recovery Time Objective (RTO) of under 1 hour.",
+            "tech_stack": [
+                "Vue.js",
+                "Python",
+                "FastAPI",
+                "MongoDB",
+                "GCP"
+            ]
+        },
+        {
+            "title": "Enterprise Cloud Migration for Metro Transit Authority",
+            "client": "Metro Transit Authority",
+            "industry": "Government",
+            "contract_value": "$3,123,000",
+            "year": 2022,
+            "certifications": [
+                "SOC 2 Type II"
+            ],
+            "description": "Led the architecture and migration of legacy on-premises databases and services to a multi-region cloud structure. Designed for active-active auto-scaling, supporting over 20,000 concurrent sessions. Achieved sub-second response times and high availability.",
+            "tech_stack": [
+                "Angular",
+                "Spring Boot",
+                "Oracle",
+                "Azure"
+            ]
+        },
+        {
+            "title": "Cybersecurity Modernization & SOC 2 Compliance",
+            "client": "Nova Retail Group",
+            "industry": "Healthcare",
+            "contract_value": "$4,131,000",
+            "year": 2020,
+            "certifications": [
+                "Google Cloud Professional Cloud Architect",
+                "CISSP",
+                "CEH"
+            ],
+            "description": "Implemented comprehensive cybersecurity posture improvements, including end-to-end data encryption at rest (AES-256) and in transit (TLS 1.3), automated vulnerability scanning, and robust IAM policies. Successfully guided client through SOC 2 Type II audit.",
+            "tech_stack": [
+                "Angular",
+                "Spring Boot",
+                "Oracle",
+                "Azure"
+            ]
+        },
+        {
+            "title": "Agile Software Development and Support Platform",
+            "client": "Metro Transit Authority",
+            "industry": "Telecom",
+            "contract_value": "$2,321,000",
+            "year": 2024,
+            "certifications": [
+                "PCI-DSS",
+                "AWS Certified Solutions Architect",
+                "PMP"
+            ],
+            "description": "Delivered core product development using Scrum-based agile development methodology with bi-weekly sprints, CI/CD automated pipeline, and TDD practices. Managed cross-functional teams with SAFe Agilist and Scrum Master certifications.",
+            "tech_stack": [
+                "Vue.js",
+                "Python",
+                "FastAPI",
+                "MongoDB",
+                "GCP"
+            ]
+        },
+        {
+            "title": "Homogeneous Data Analytics & WCAG Accessibility Portal",
+            "client": "Zenith Cybernetics",
+            "industry": "Retail",
+            "contract_value": "$3,418,000",
+            "year": 2025,
+            "certifications": [
+                "TOGAF",
+                "SAFe Agilist",
+                "PMP"
+            ],
+            "description": "Created a unified analytics dashboard integrating data from 8 heterogeneous databases. Provided real-time visualization of key performance indicators with full accessibility compliance matching WCAG 2.1 Level AA standards.",
+            "tech_stack": [
+                "ASP.NET Core",
+                "SQL Server",
+                "IIS",
+                "Azure"
+            ]
+        },
+        {
+            "title": "Disaster Recovery and Resilient Backup System",
+            "client": "Metro Transit Authority",
+            "industry": "Healthcare",
+            "contract_value": "$1,990,000",
+            "year": 2020,
+            "certifications": [
+                "ISO 27001",
+                "CISM"
+            ],
+            "description": "Designed and deployed a geo-redundant disaster recovery framework. Implemented real-time database replication, yielding a Recovery Point Objective (RPO) of under 5 minutes and a Recovery Time Objective (RTO) of under 1 hour.",
+            "tech_stack": [
+                "Django",
+                "PostgreSQL",
+                "Docker",
+                "Kubernetes"
+            ]
+        },
+        {
+            "title": "Enterprise Cloud Migration for Nexus Tech Solutions",
+            "client": "Nexus Tech Solutions",
+            "industry": "Retail",
+            "contract_value": "$208,000",
+            "year": 2020,
+            "certifications": [
+                "SOC 2 Type II",
+                "AWS Certified Solutions Architect",
+                "FedRAMP Certified"
+            ],
+            "description": "Led the architecture and migration of legacy on-premises databases and services to a multi-region cloud structure. Designed for active-active auto-scaling, supporting over 20,000 concurrent sessions. Achieved sub-second response times and high availability.",
+            "tech_stack": [
+                "Django",
+                "PostgreSQL",
+                "Docker",
+                "Kubernetes"
+            ]
+        },
+        {
+            "title": "Cybersecurity Modernization & SOC 2 Compliance",
+            "client": "Horizon Aerospace",
+            "industry": "Government",
+            "contract_value": "$730,000",
+            "year": 2024,
+            "certifications": [
+                "PMP"
+            ],
+            "description": "Implemented comprehensive cybersecurity posture improvements, including end-to-end data encryption at rest (AES-256) and in transit (TLS 1.3), automated vulnerability scanning, and robust IAM policies. Successfully guided client through SOC 2 Type II audit.",
+            "tech_stack": [
+                "React Native",
+                "Firebase",
+                "Node.js",
+                "MongoDB"
+            ]
+        },
+        {
+            "title": "Agile Software Development and Support Platform",
+            "client": "Vanguard Defense Systems",
+            "industry": "Defense",
+            "contract_value": "$4,567,000",
+            "year": 2021,
+            "certifications": [
+                "FedRAMP Certified",
+                "AWS Certified Solutions Architect",
+                "ITIL v4"
+            ],
+            "description": "Delivered core product development using Scrum-based agile development methodology with bi-weekly sprints, CI/CD automated pipeline, and TDD practices. Managed cross-functional teams with SAFe Agilist and Scrum Master certifications.",
+            "tech_stack": [
+                "Django",
+                "PostgreSQL",
+                "Docker",
+                "Kubernetes"
+            ]
+        },
+        {
+            "title": "Homogeneous Data Analytics & WCAG Accessibility Portal",
+            "client": "Metro Transit Authority",
+            "industry": "Education",
+            "contract_value": "$922,000",
+            "year": 2020,
+            "certifications": [
+                "PCI-DSS",
+                "Microsoft Certified: Azure Solutions Architect",
+                "Certified ScrumMaster (CSM)"
+            ],
+            "description": "Created a unified analytics dashboard integrating data from 8 heterogeneous databases. Provided real-time visualization of key performance indicators with full accessibility compliance matching WCAG 2.1 Level AA standards.",
+            "tech_stack": [
+                "Django",
+                "PostgreSQL",
+                "Docker",
+                "Kubernetes"
+            ]
+        },
+        {
+            "title": "Disaster Recovery and Resilient Backup System",
+            "client": "State Department of Education",
+            "industry": "Defense",
+            "contract_value": "$956,000",
+            "year": 2020,
+            "certifications": [
+                "CEH",
+                "ITIL v4"
+            ],
+            "description": "Designed and deployed a geo-redundant disaster recovery framework. Implemented real-time database replication, yielding a Recovery Point Objective (RPO) of under 5 minutes and a Recovery Time Objective (RTO) of under 1 hour.",
+            "tech_stack": [
+                "React",
+                "Node.js",
+                "PostgreSQL",
+                "AWS"
+            ]
+        },
+        {
+            "title": "Enterprise Cloud Migration for Pinnacle Capital",
+            "client": "Pinnacle Capital",
+            "industry": "Healthcare",
+            "contract_value": "$1,719,000",
+            "year": 2021,
+            "certifications": [
+                "HIPAA Compliance Certified",
+                "CISSP",
+                "Certified ScrumMaster (CSM)"
+            ],
+            "description": "Led the architecture and migration of legacy on-premises databases and services to a multi-region cloud structure. Designed for active-active auto-scaling, supporting over 20,000 concurrent sessions. Achieved sub-second response times and high availability.",
+            "tech_stack": [
+                "Django",
+                "PostgreSQL",
+                "Docker",
+                "Kubernetes"
+            ]
+        },
+        {
+            "title": "Cybersecurity Modernization & SOC 2 Compliance",
+            "client": "Apex Financial Corp",
+            "industry": "Logistics",
+            "contract_value": "$2,196,000",
+            "year": 2020,
+            "certifications": [
+                "AWS Certified Solutions Architect",
+                "ISO 27001"
+            ],
+            "description": "Implemented comprehensive cybersecurity posture improvements, including end-to-end data encryption at rest (AES-256) and in transit (TLS 1.3), automated vulnerability scanning, and robust IAM policies. Successfully guided client through SOC 2 Type II audit.",
+            "tech_stack": [
+                "Python",
+                "PyTorch",
+                "Spark",
+                "AWS S3",
+                "Snowflake"
+            ]
+        },
+        {
+            "title": "Agile Software Development and Support Platform",
+            "client": "Vanguard Defense Systems",
+            "industry": "Telecom",
+            "contract_value": "$914,000",
+            "year": 2021,
+            "certifications": [
+                "PCI-DSS"
+            ],
+            "description": "Delivered core product development using Scrum-based agile development methodology with bi-weekly sprints, CI/CD automated pipeline, and TDD practices. Managed cross-functional teams with SAFe Agilist and Scrum Master certifications.",
+            "tech_stack": [
+                "React",
+                "Node.js",
+                "PostgreSQL",
+                "AWS"
+            ]
+        },
+        {
+            "title": "Homogeneous Data Analytics & WCAG Accessibility Portal",
+            "client": "Metro Transit Authority",
+            "industry": "Defense",
+            "contract_value": "$3,435,000",
+            "year": 2020,
+            "certifications": [
+                "ITIL v4"
+            ],
+            "description": "Created a unified analytics dashboard integrating data from 8 heterogeneous databases. Provided real-time visualization of key performance indicators with full accessibility compliance matching WCAG 2.1 Level AA standards.",
+            "tech_stack": [
+                "Django",
+                "PostgreSQL",
+                "Docker",
+                "Kubernetes"
+            ]
+        },
+        {
+            "title": "Disaster Recovery and Resilient Backup System",
+            "client": "Department of Transportation",
+            "industry": "Education",
+            "contract_value": "$3,877,000",
+            "year": 2022,
+            "certifications": [
+                "FedRAMP Certified",
+                "CISSP"
+            ],
+            "description": "Designed and deployed a geo-redundant disaster recovery framework. Implemented real-time database replication, yielding a Recovery Point Objective (RPO) of under 5 minutes and a Recovery Time Objective (RTO) of under 1 hour.",
+            "tech_stack": [
+                "ASP.NET Core",
+                "SQL Server",
+                "IIS",
+                "Azure"
+            ]
+        },
+        {
+            "title": "Enterprise Cloud Migration for Nova Retail Group",
+            "client": "Nova Retail Group",
+            "industry": "Logistics",
+            "contract_value": "$629,000",
+            "year": 2024,
+            "certifications": [
+                "SOC 2 Type II",
+                "TOGAF",
+                "Microsoft Certified: Azure Solutions Architect"
+            ],
+            "description": "Led the architecture and migration of legacy on-premises databases and services to a multi-region cloud structure. Designed for active-active auto-scaling, supporting over 20,000 concurrent sessions. Achieved sub-second response times and high availability.",
+            "tech_stack": [
+                "Django",
+                "PostgreSQL",
+                "Docker",
+                "Kubernetes"
+            ]
+        },
+        {
+            "title": "Cybersecurity Modernization & SOC 2 Compliance",
+            "client": "Department of Transportation",
+            "industry": "Government",
+            "contract_value": "$4,269,000",
+            "year": 2024,
+            "certifications": [
+                "SOC 2 Type II"
+            ],
+            "description": "Implemented comprehensive cybersecurity posture improvements, including end-to-end data encryption at rest (AES-256) and in transit (TLS 1.3), automated vulnerability scanning, and robust IAM policies. Successfully guided client through SOC 2 Type II audit.",
+            "tech_stack": [
+                "Python",
+                "PyTorch",
+                "Spark",
+                "AWS S3",
+                "Snowflake"
+            ]
+        },
+        {
+            "title": "Agile Software Development and Support Platform",
+            "client": "Nexus Tech Solutions",
+            "industry": "Healthcare",
+            "contract_value": "$711,000",
+            "year": 2024,
+            "certifications": [
+                "SAFe Agilist"
+            ],
+            "description": "Delivered core product development using Scrum-based agile development methodology with bi-weekly sprints, CI/CD automated pipeline, and TDD practices. Managed cross-functional teams with SAFe Agilist and Scrum Master certifications.",
+            "tech_stack": [
+                "Vue.js",
+                "Python",
+                "FastAPI",
+                "MongoDB",
+                "GCP"
+            ]
+        },
+        {
+            "title": "Homogeneous Data Analytics & WCAG Accessibility Portal",
+            "client": "State Department of Education",
+            "industry": "Healthcare",
+            "contract_value": "$475,000",
+            "year": 2024,
+            "certifications": [
+                "PCI-DSS"
+            ],
+            "description": "Created a unified analytics dashboard integrating data from 8 heterogeneous databases. Provided real-time visualization of key performance indicators with full accessibility compliance matching WCAG 2.1 Level AA standards.",
+            "tech_stack": [
+                "Django",
+                "PostgreSQL",
+                "Docker",
+                "Kubernetes"
+            ]
+        },
+        {
+            "title": "Disaster Recovery and Resilient Backup System",
+            "client": "Vanguard Defense Systems",
+            "industry": "Telecom",
+            "contract_value": "$2,286,000",
+            "year": 2021,
+            "certifications": [
+                "CEH",
+                "AWS Certified Solutions Architect",
+                "Google Cloud Professional Cloud Architect"
+            ],
+            "description": "Designed and deployed a geo-redundant disaster recovery framework. Implemented real-time database replication, yielding a Recovery Point Objective (RPO) of under 5 minutes and a Recovery Time Objective (RTO) of under 1 hour.",
+            "tech_stack": [
+                "React Native",
+                "Firebase",
+                "Node.js",
+                "MongoDB"
+            ]
+        },
+        {
+            "title": "Enterprise Cloud Migration for State Department of Education",
+            "client": "State Department of Education",
+            "industry": "Finance",
+            "contract_value": "$3,895,000",
+            "year": 2022,
+            "certifications": [
+                "ISO 27001"
+            ],
+            "description": "Led the architecture and migration of legacy on-premises databases and services to a multi-region cloud structure. Designed for active-active auto-scaling, supporting over 20,000 concurrent sessions. Achieved sub-second response times and high availability.",
+            "tech_stack": [
+                "ASP.NET Core",
+                "SQL Server",
+                "IIS",
+                "Azure"
+            ]
+        },
+        {
+            "title": "Cybersecurity Modernization & SOC 2 Compliance",
+            "client": "Metro Transit Authority",
+            "industry": "Healthcare",
+            "contract_value": "$4,554,000",
+            "year": 2021,
+            "certifications": [
+                "PMP",
+                "CISSP",
+                "Microsoft Certified: Azure Solutions Architect"
+            ],
+            "description": "Implemented comprehensive cybersecurity posture improvements, including end-to-end data encryption at rest (AES-256) and in transit (TLS 1.3), automated vulnerability scanning, and robust IAM policies. Successfully guided client through SOC 2 Type II audit.",
+            "tech_stack": [
+                "Angular",
+                "Spring Boot",
+                "Oracle",
+                "Azure"
+            ]
+        },
+        {
+            "title": "Agile Software Development and Support Platform",
+            "client": "Horizon Aerospace",
+            "industry": "Healthcare",
+            "contract_value": "$3,177,000",
+            "year": 2022,
+            "certifications": [
+                "HIPAA Compliance Certified"
+            ],
+            "description": "Delivered core product development using Scrum-based agile development methodology with bi-weekly sprints, CI/CD automated pipeline, and TDD practices. Managed cross-functional teams with SAFe Agilist and Scrum Master certifications.",
+            "tech_stack": [
+                "Django",
+                "PostgreSQL",
+                "Docker",
+                "Kubernetes"
+            ]
+        },
+        {
+            "title": "Homogeneous Data Analytics & WCAG Accessibility Portal",
+            "client": "Pinnacle Capital",
+            "industry": "Telecom",
+            "contract_value": "$4,483,000",
+            "year": 2020,
+            "certifications": [
+                "CISM",
+                "HIPAA Compliance Certified",
+                "CEH"
+            ],
+            "description": "Created a unified analytics dashboard integrating data from 8 heterogeneous databases. Provided real-time visualization of key performance indicators with full accessibility compliance matching WCAG 2.1 Level AA standards.",
+            "tech_stack": [
+                "ASP.NET Core",
+                "SQL Server",
+                "IIS",
+                "Azure"
+            ]
+        },
+        {
+            "title": "Disaster Recovery and Resilient Backup System",
+            "client": "Federal Health Authority",
+            "industry": "Finance",
+            "contract_value": "$1,095,000",
+            "year": 2020,
+            "certifications": [
+                "Google Cloud Professional Cloud Architect",
+                "FedRAMP Certified",
+                "HIPAA Compliance Certified"
+            ],
+            "description": "Designed and deployed a geo-redundant disaster recovery framework. Implemented real-time database replication, yielding a Recovery Point Objective (RPO) of under 5 minutes and a Recovery Time Objective (RTO) of under 1 hour.",
+            "tech_stack": [
+                "ASP.NET Core",
+                "SQL Server",
+                "IIS",
+                "Azure"
+            ]
+        },
+        {
+            "title": "Enterprise Cloud Migration for Summit Energy Partners",
+            "client": "Summit Energy Partners",
+            "industry": "Retail",
+            "contract_value": "$1,817,000",
+            "year": 2025,
+            "certifications": [
+                "PMP",
+                "FedRAMP Certified",
+                "SAFe Agilist"
+            ],
+            "description": "Led the architecture and migration of legacy on-premises databases and services to a multi-region cloud structure. Designed for active-active auto-scaling, supporting over 20,000 concurrent sessions. Achieved sub-second response times and high availability.",
+            "tech_stack": [
+                "React Native",
+                "Firebase",
+                "Node.js",
+                "MongoDB"
+            ]
+        },
+        {
+            "title": "Cybersecurity Modernization & SOC 2 Compliance",
+            "client": "Global Logistics Inc",
+            "industry": "Government",
+            "contract_value": "$3,619,000",
+            "year": 2022,
+            "certifications": [
+                "ISO 27001"
+            ],
+            "description": "Implemented comprehensive cybersecurity posture improvements, including end-to-end data encryption at rest (AES-256) and in transit (TLS 1.3), automated vulnerability scanning, and robust IAM policies. Successfully guided client through SOC 2 Type II audit.",
+            "tech_stack": [
+                "Angular",
+                "Spring Boot",
+                "Oracle",
+                "Azure"
+            ]
+        },
+        {
+            "title": "Agile Software Development and Support Platform",
+            "client": "SecureCare Hospitals",
+            "industry": "Finance",
+            "contract_value": "$1,473,000",
+            "year": 2025,
+            "certifications": [
+                "PCI-DSS",
+                "PMP"
+            ],
+            "description": "Delivered core product development using Scrum-based agile development methodology with bi-weekly sprints, CI/CD automated pipeline, and TDD practices. Managed cross-functional teams with SAFe Agilist and Scrum Master certifications.",
+            "tech_stack": [
+                "ASP.NET Core",
+                "SQL Server",
+                "IIS",
+                "Azure"
+            ]
+        },
+        {
+            "title": "Homogeneous Data Analytics & WCAG Accessibility Portal",
+            "client": "Department of Transportation",
+            "industry": "Healthcare",
+            "contract_value": "$1,371,000",
+            "year": 2024,
+            "certifications": [
+                "TOGAF"
+            ],
+            "description": "Created a unified analytics dashboard integrating data from 8 heterogeneous databases. Provided real-time visualization of key performance indicators with full accessibility compliance matching WCAG 2.1 Level AA standards.",
+            "tech_stack": [
+                "Angular",
+                "Spring Boot",
+                "Oracle",
+                "Azure"
+            ]
+        },
+        {
+            "title": "Disaster Recovery and Resilient Backup System",
+            "client": "Summit Energy Partners",
+            "industry": "Telecom",
+            "contract_value": "$3,670,000",
+            "year": 2021,
+            "certifications": [
+                "CISM"
+            ],
+            "description": "Designed and deployed a geo-redundant disaster recovery framework. Implemented real-time database replication, yielding a Recovery Point Objective (RPO) of under 5 minutes and a Recovery Time Objective (RTO) of under 1 hour.",
+            "tech_stack": [
+                "Vue.js",
+                "Python",
+                "FastAPI",
+                "MongoDB",
+                "GCP"
+            ]
+        }
+    ]
+}

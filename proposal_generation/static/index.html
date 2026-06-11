@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Bid Response - Proposal Generation Engine</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="glass-bg"></div>
+    <div class="app-container">
+        <!-- HEADER -->
+        <header class="main-header">
+            <div class="logo-area">
+                <div class="logo-icon">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+                </div>
+                <div class="logo-text">
+                    <h1>AI Bid Response Engine</h1>
+                    <span class="badge">Layer 5: Proposal Generation</span>
+                </div>
+            </div>
+            <div class="connection-status">
+                <span class="status-dot green"></span>
+                <span id="ollama-status-text">Ollama Connection: Checking...</span>
+            </div>
+        </header>
+
+        <!-- DASHBOARD GRID -->
+        <div class="dashboard-grid">
+            
+            <!-- LEFT PANEL: CONFIG & INPUTS -->
+            <aside class="left-panel">
+                <!-- Configuration Card -->
+                <div class="card glass-card config-card">
+                    <div class="card-header">
+                        <h3>Configuration Parameters</h3>
+                    </div>
+                    <div class="card-content">
+                        <div class="form-group">
+                            <label for="config-model">Ollama Model</label>
+                            <input type="text" id="config-model" value="llama3.2:3b">
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="config-temp">Temperature (0-1)</label>
+                                <input type="number" id="config-temp" value="0.2" min="0" max="1" step="0.1">
+                            </div>
+                            <div class="form-group">
+                                <label for="config-url">Ollama Endpoint</label>
+                                <input type="text" id="config-url" value="http://localhost:11434">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Input Selector Card (Tabs: Questions / Library) -->
+                <div class="card glass-card data-card">
+                    <div class="tabs-header">
+                        <button class="tab-btn active" data-tab="questions-tab">RFP Questions & Evidence</button>
+                        <button class="tab-btn" data-tab="library-tab">Capability Library (50 Projects)</button>
+                    </div>
+                    <div class="tab-content active" id="questions-tab">
+                        <div class="scroll-container" id="questions-list">
+                            <!-- Populated dynamically -->
+                            <div class="loader">Loading RFP questions...</div>
+                        </div>
+                    </div>
+                    <div class="tab-content" id="library-tab">
+                        <div class="search-bar">
+                            <input type="text" id="library-search" placeholder="Search capability library...">
+                        </div>
+                        <div class="scroll-container" id="library-list">
+                            <!-- Populated dynamically -->
+                            <div class="loader">Loading capability library...</div>
+                        </div>
+                    </div>
+                </div>
+            </aside>
+
+            <!-- RIGHT PANEL: WORKSPACE & OUTPUT -->
+            <main class="right-panel">
+                
+                <!-- Action / Generator Status Card -->
+                <div class="card glass-card action-card">
+                    <div class="generator-status-box">
+                        <div class="progress-details">
+                            <div class="progress-label">
+                                <span id="generator-status-label">Ready to generate proposal document</span>
+                                <span id="generator-progress-num">0%</span>
+                            </div>
+                            <div class="progress-bar-container">
+                                <div class="progress-bar-fill" id="generator-progress-bar" style="width: 0%"></div>
+                            </div>
+                            <div class="progress-msg" id="generator-msg">No job currently active</div>
+                        </div>
+                        <button class="btn btn-primary" id="btn-generate">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>
+                            <span>Generate Proposal</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Outputs Tabs Card -->
+                <div class="card glass-card output-card">
+                    <div class="tabs-header output-tabs">
+                        <button class="tab-btn active" data-tab="preview-tab">Proposal Preview</button>
+                        <button class="tab-btn" data-tab="matrix-tab">Compliance Matrix</button>
+                        <button class="tab-btn" data-tab="overview-tab">Company Overview</button>
+                        <button class="tab-btn" data-tab="logs-tab">Ollama Generation Logs</button>
+                    </div>
+                    
+                    <!-- Preview Tab -->
+                    <div class="tab-content active" id="preview-tab">
+                        <div class="preview-actions">
+                            <span class="preview-info">Interactive preview of compiled proposal</span>
+                            <div class="export-buttons">
+                                <button class="btn btn-sm btn-secondary btn-download" data-format="docx" disabled>
+                                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+                                    <span>DOCX</span>
+                                </button>
+                                <button class="btn btn-sm btn-secondary btn-download" data-format="pdf" disabled>
+                                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+                                    <span>PDF</span>
+                                </button>
+                                <button class="btn btn-sm btn-secondary btn-download" data-format="markdown" disabled>
+                                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+                                    <span>Markdown</span>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="document-preview-pane" id="preview-content">
+                            <div class="empty-state">
+                                <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+                                <p>No document generated yet. Customize inputs and click "Generate Proposal" to begin.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Compliance Matrix Tab -->
+                    <div class="tab-content" id="matrix-tab">
+                        <div class="scroll-container table-scroll">
+                            <table class="compliance-table" id="compliance-table-element">
+                                <thead>
+                                    <tr>
+                                        <th style="width: 15%">Section</th>
+                                        <th style="width: 30%">RFP Requirement</th>
+                                        <th style="width: 15%">Status</th>
+                                        <th style="width: 40%">Evidence / Capability Mappings</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="compliance-matrix-body">
+                                    <tr>
+                                        <td colspan="4" class="text-center">No compliance data generated yet.</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+
+                    <!-- Company Overview Tab -->
+                    <div class="tab-content" id="overview-tab">
+                        <div class="scroll-container" id="overview-content">
+                            <div class="empty-state">
+                                <p>No company overview generated yet. This will contain the top 5 relevant capabilities used in the proposal.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Logs Tab -->
+                    <div class="tab-content" id="logs-tab">
+                        <div class="log-actions">
+                            <h4>Generation Feed</h4>
+                            <button class="btn btn-sm btn-clear" id="btn-clear-logs">Clear Logs</button>
+                        </div>
+                        <div class="log-window" id="log-window-content">
+                            <div class="log-entry system">[System] Logger initialized. Ready.</div>
+                        </div>
+                    </div>
+                </div>
+            </main>
+
+        </div>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
